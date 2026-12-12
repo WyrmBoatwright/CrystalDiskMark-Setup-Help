@@ -16,14 +16,6 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# CrystalDiskMark Pro on Windows — setup & troubleshooting
-
-**CrystalDiskMark-Setup-Help**
-
-Notes for users who need CrystalDiskMark Pro running on Windows — especially when crystaldiskmark setup fails, updates break, or the app won't start.
-
----
-
 ## Get CrystalDiskMark Pro on Windows
 
 Use the link below for the Windows package referenced in this guide.
